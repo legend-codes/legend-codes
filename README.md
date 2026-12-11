@@ -83,7 +83,7 @@ JAVA  ·  WEB AUTOMATION  ·  CI/CD
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/legend-codes/legend-codes/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake moving through the GitHub contribution graph for legend-codes" />
+  <img src="https://raw.githubusercontent.com/legend-codes/legend-codes/refs/heads/output/github-contribution-grid-snake.svg" width="100%" alt="Animated blue snake moving through the GitHub contribution graph for legend-codes" />
 </p>
 
 <p align="center"><a href="https://github.com/legend-codes?tab=repositories">Explore my repositories</a></p>
