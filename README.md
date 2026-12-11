@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/legend-codes/legend-codes/raw/3b74e83bc63f2cb53feb6baae644a6746be8ae00/assets/profile-cover.svg" width="100%" alt="Mohammed Muneeb, legend-codes. Java, web testing, and CI/CD." />
+  <img src="./assets/manga-cover.svg" width="100%" alt="Mohammed Muneeb, legend-codes. Java, web testing, and CI/CD." />
   <p>
     <a href="https://github.com/legend-codes?tab=repositories"><img src="https://img.shields.io/badge/Repositories-123a86?style=for-the-badge&amp;logo=github&amp;logoColor=c7edff" alt="Browse my repositories" /></a>
     <a href="https://github.com/legend-codes#js-contribution-activity"><img src="https://img.shields.io/badge/Contribution%20history-174bae?style=for-the-badge&amp;logo=github&amp;logoColor=c7edff" alt="View contribution history" /></a>
@@ -11,6 +11,8 @@
 I'm **Mohammed Muneeb**. I build Java projects, automate browser tests, and experiment with the pipelines that build and ship software. My team projects also take me into web interfaces, APIs, and prototyping. Away from the keyboard, I'm usually gaming.
 
 ## Featured projects
+
+<img src="./assets/manga-projects.svg" width="100%" alt="" />
 
 <table width="100%">
   <tr>
@@ -41,6 +43,8 @@ I'm **Mohammed Muneeb**. I build Java projects, automate browser tests, and expe
 
 ## Team contributions
 
+<img src="./assets/manga-team.svg" width="100%" alt="" />
+
 | Project | My contribution |
 | --- | --- |
 | [AetherGrid](https://github.com/MrZayidKhan/AetherGrid/pull/13) | Express API, Supabase registry, and documentation for checking registry setup. |
@@ -51,6 +55,8 @@ I'm **Mohammed Muneeb**. I build Java projects, automate browser tests, and expe
 
 ## Tech stack and tools
 
+<img src="./assets/manga-tools.svg" width="100%" alt="" />
+
 | Area | Tools and technologies |
 | --- | --- |
 | Languages | <img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;Java &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;JavaScript &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;TypeScript &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;Python &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=c&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;C |
@@ -59,6 +65,8 @@ I'm **Mohammed Muneeb**. I build Java projects, automate browser tests, and expe
 | Development | <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;Git &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;GitHub &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;Visual&nbsp;Studio&nbsp;Code |
 
 ## GitHub activity
+
+<img src="./assets/manga-activity.svg" width="100%" alt="" />
 
 <p align="center">
   <a href="https://github.com/legend-codes#js-contribution-activity">
