@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="76" viewBox="0 0 1200 76" role="img" aria-labelledby="title">
-  <title id="title">Featured Projects</title>
+  <title id="title">Top Projects and Repositories</title>
   <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#0B1D38"/><stop offset="1" stop-color="#102F63"/></linearGradient><pattern id="p" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#79C0FF"/></pattern></defs>
   <style>.s{animation:slide 8s ease-in-out infinite}.c{animation:blink 1s steps(2,end) infinite}@keyframes slide{0%,100%{transform:translateX(0);opacity:.25}50%{transform:translateX(-32px);opacity:.75}}@keyframes blink{50%{opacity:.15}}@media(prefers-reduced-motion:reduce){.s,.c{animation:none}}</style>
   <rect x="1" y="1" width="1198" height="74" rx="13" fill="url(#g)" stroke="#58A6FF" stroke-opacity=".7" stroke-width="2"/>
   <rect class="s" x="747" y="2" width="450" height="72" fill="url(#p)" opacity=".45"/>
   <path d="M743 2 667 74m99-72-76 72" stroke="#58A6FF" stroke-opacity=".35"/>
-  <text x="30" y="48" fill="#EAF4FF" font-family="Consolas,monospace" font-size="26" font-weight="700" letter-spacing="2">FEATURED PROJECTS</text>
+  <text x="30" y="48" fill="#EAF4FF" font-family="Consolas,monospace" font-size="26" font-weight="700" letter-spacing="2">TOP PROJECTS &amp; REPOSITORIES</text>
   <text x="834" y="47" fill="#79C0FF" font-family="Consolas,monospace" font-size="15">$ ls ~/projects</text><rect class="c" x="972" y="31" width="10" height="19" rx="1" fill="#58A6FF"/>
   <path d="M1118 26h34v27h-34zM1126 33h18m-18 7h18m-18 7h10" fill="none" stroke="#79C0FF" stroke-width="1.5"/>
 </svg>

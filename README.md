@@ -21,16 +21,34 @@ I'm **Mohammed Muneeb** — a developer who enjoys building with Java, automatin
 JAVA  ·  WEB AUTOMATION  ·  CI/CD
 ```
 
-## Featured projects
+<img src="./assets/section-projects.svg" width="100%" alt="Animated blue Top Projects and Repositories section banner" />
 
-<img src="./assets/section-projects.svg" width="100%" alt="Animated blue Featured Projects section banner" />
-
-- **[Banking App](https://github.com/legend-codes/banking-app)** — Java banking exercise with JUnit tests, a Docker image, and a GitHub Actions workflow. `Java 17` · `Maven` · `Docker`
-- **[Selenium Automation](https://github.com/legend-codes/SELENIUM_AUTOMATION)** — browser automation exercises in Java with TestNG and GitHub Actions. `Java` · `Selenium` · `TestNG`
-- **[Maven CI/CD Pipeline](https://github.com/legend-codes/maven-github)** — Java build lab combining Jenkins, automated tests, SonarQube analysis, and Docker packaging. `Java 17` · `Maven` · `Jenkins` · `Docker`
-- **[AetherGrid](https://github.com/MrZayidKhan/AetherGrid)** <sub>Team project</sub> — renewable-energy-credit marketplace prototype. I worked on the Express API and Supabase registry. `Express` · `Supabase` · `PostgreSQL`
-
-## Team contributions
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/legend-codes/banking-app">Banking App ↗</a></h3>
+      <p>A Java banking exercise with JUnit tests, a Docker image, and a GitHub Actions workflow.</p>
+      <sub>JAVA 17 &nbsp;·&nbsp; MAVEN &nbsp;·&nbsp; DOCKER</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/legend-codes/SELENIUM_AUTOMATION">Selenium Automation ↗</a></h3>
+      <p>Browser automation exercises in Java with TestNG and GitHub Actions.</p>
+      <sub>JAVA &nbsp;·&nbsp; SELENIUM &nbsp;·&nbsp; TESTNG</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/legend-codes/maven-github">Maven CI/CD Pipeline ↗</a></h3>
+      <p>A Java build lab combining Jenkins, automated tests, SonarQube analysis, and Docker packaging.</p>
+      <sub>JAVA 17 &nbsp;·&nbsp; MAVEN &nbsp;·&nbsp; JENKINS &nbsp;·&nbsp; DOCKER</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MrZayidKhan/AetherGrid">AetherGrid ↗</a> <sub>TEAM PROJECT</sub></h3>
+      <p>A renewable-energy-credit marketplace prototype. I worked on the Express API and Supabase registry.</p>
+      <sub>EXPRESS &nbsp;·&nbsp; SUPABASE &nbsp;·&nbsp; POSTGRESQL</sub>
+    </td>
+  </tr>
+</table>
 
 <img src="./assets/section-team.svg" width="100%" alt="Animated blue Team Contributions section banner" />
 
@@ -39,8 +57,6 @@ JAVA  ·  WEB AUTOMATION  ·  CI/CD
 - **[Flora Archive](https://github.com/MrZayidKhan/flora-archive/pull/3)** — connected researcher forms to the backend and tested record creation, editing, and deletion.
 - **[Jyotisha Atlas](https://github.com/MrZayidKhan/Jyotisha-Atlas/pull/3)** — connected location and time-zone lookup to the birth form and tested edge cases.
 - **[Grid-Based Agent Simulation](https://github.com/MrZayidKhan/Grid-Based-Agent-Simulation/pull/3)** — helped implement map-editor controls and test custom maps.
-
-## Tech stack
 
 <img src="./assets/section-stack.svg" width="100%" alt="Animated blue Tech Stack section banner" />
 
