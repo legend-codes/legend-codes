@@ -11,8 +11,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;pause=1100&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Building+with+Java+and+Python;Automating+the+web+with+Selenium;Learning+how+great+software+ships" alt="Animated introduction: building with Java and Python, automating the web with Selenium, and learning how great software ships." />
 </p>
 
-## About me
-
 <img src="./assets/section-about.svg" width="100%" alt="Animated blue About Me section banner" />
 
 I'm **Mohammed Muneeb** — a developer who enjoys building with Java, automating browser tests, and exploring how software gets built and shipped. Team projects have also brought me into web interfaces, APIs, and prototyping. When I'm away from code, I'm usually gaming.
@@ -78,9 +76,7 @@ JAVA  ·  WEB AUTOMATION  ·  CI/CD
   <img src="https://streak-stats.demolab.com?user=legend-codes&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;ring=58A6FF&amp;fire=79C0FF&amp;currStreakLabel=58A6FF&amp;sideLabels=DCEBFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=8B949E" width="70%" alt="GitHub contribution streak for legend-codes" />
 </p>
 
-<p align="center">
-  <img src="https://gitshine.com/graph?username=legend-codes&amp;bg_color=0D1117&amp;color=DCEBFF&amp;line=1677FF&amp;point=79C0FF&amp;area=true&amp;hide_border=true" width="100%" alt="Contribution activity graph for legend-codes with a blue area and line theme." />
-</p>
+<img src="./assets/section-snake.svg" width="100%" alt="Animated blue Contribution Snake section banner" />
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/legend-codes/legend-codes/refs/heads/output/github-contribution-grid-snake.svg" width="100%" alt="Animated blue snake moving through the GitHub contribution graph for legend-codes" />
