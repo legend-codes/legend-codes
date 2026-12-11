@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="62" viewBox="0 0 1200 62" role="img" aria-labelledby="title">
+  <title id="title">Tech stack and tools manga divider</title>
+  <defs><pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".75" fill="#e4e1d9"/></pattern><clipPath id="ink"><rect x="824" y="7" width="365" height="48"/></clipPath></defs>
+  <style>
+    .tone { animation: drift 7s ease-in-out infinite; }
+    .trace { animation: trace 8s ease-in-out infinite; }
+    @keyframes drift { 0%,100%{transform:translateX(0);opacity:.13;} 50%{transform:translateX(-20px);opacity:.38;} }
+    @keyframes trace { 0%,14%{stroke-dashoffset:100;opacity:0;} 57%,72%{stroke-dashoffset:0;opacity:1;} 100%{stroke-dashoffset:0;opacity:0;} }
+    @media(prefers-reduced-motion:reduce){.tone,.trace{animation:none;}}
+  </style>
+  <rect x="1" y="1" width="1198" height="60" fill="#eeece6" stroke="#222329" stroke-width="2"/>
+  <rect x="10" y="7" width="1180" height="48" fill="#f8f7f2" stroke="#969590"/>
+  <rect x="824" y="7" width="366" height="48" fill="#141d2d"/>
+  <path class="tone" d="M814 7h225l-98 48H814zm245 0h151v48h-211z" fill="url(#dots)" opacity=".28" clip-path="url(#ink)"/>
+  <path d="M824 7v48M817 7v48M1092 7v48" stroke="#2a3448" stroke-width="1"/>
+  <path d="M31 37h750m-750 7h274" stroke="#86878a" stroke-width="1"/>
+  <path class="trace" d="M31 37h750" pathLength="100" stroke="#17253c" stroke-width="2" stroke-dasharray="100" stroke-dashoffset="100"/>
+  <path d="M932 25l-12 9 12 9m22-19-10 21m22-20 12 9-12 9m22 0h22" fill="none" stroke="#f4f1e9" stroke-width="1.55" stroke-linejoin="round"/>
+</svg>
