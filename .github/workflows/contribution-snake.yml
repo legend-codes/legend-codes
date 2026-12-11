@@ -1,0 +1,30 @@
+name: Update contribution snake
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: legend-codes
+          outputs: |
+            dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=58A6FF&color_dots=0D1B2A,123F72,1D6FD1,58A6FF,B6E3FF
+
+      - name: Publish animation
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: output
+          publish_dir: ./dist
+          force_orphan: true
