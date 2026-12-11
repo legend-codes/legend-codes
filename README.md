@@ -1,158 +1,69 @@
 <div align="center">
-
-# ⚡ MOHAMMED MUNEEB
-
-### `Legend-codes`
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2600&pause=850&color=BB9AF7&center=true&vCenter=true&width=850&lines=DEVELOPER+%7C+PROGRAMMER+%7C+GAMER;I+TURN+COFFEE+INTO+CODE;BUILDING+COOL+STUFF+AND+BREAKING+IT;DEBUGGING+IS+JUST+UNPLANNED+LEARNING;CODE+HARD.+GAME+HARDER." alt="Animated developer introduction" />
-
-<p><em>Curious mind. Chaotic ideas. Endless commits.</em></p>
-
-### `CODE  •  CREATE  •  GAME  •  REPEAT`
-
+  <img src="./assets/profile-cover.svg" width="100%" alt="Mohammed Muneeb, legend-codes. Java, web testing, and CI/CD." />
+  <p>
+    <a href="https://github.com/legend-codes?tab=repositories"><img src="https://img.shields.io/badge/Repositories-123a86?style=for-the-badge&amp;logo=github&amp;logoColor=c7edff" alt="Browse my repositories" /></a>
+    <a href="https://github.com/legend-codes#js-contribution-activity"><img src="https://img.shields.io/badge/Contribution%20history-174bae?style=for-the-badge&amp;logo=github&amp;logoColor=c7edff" alt="View contribution history" /></a>
+  </p>
 </div>
 
-<table align="center" border="0" cellpadding="14" cellspacing="0">
+## About me
+
+I'm **Mohammed Muneeb**. I build Java projects, automate browser tests, and experiment with the pipelines that build and ship software. My team projects also take me into web interfaces, APIs, and prototyping. Away from the keyboard, I'm usually gaming.
+
+## Featured projects
+
+<table width="100%">
   <tr>
-    <td align="center" valign="top">
-      <a href="https://github.com/Legend-codes"><img src="https://cdn.simpleicons.org/github/BB9AF7" height="42" alt="GitHub logo" /></a><br />
-      <strong>LEGEND-CODES</strong><br />
-      <sub>Projects · Repositories · Ideas</sub>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/legend-codes/banking-app">Banking App</a></strong><br />
+      A Java banking exercise with JUnit tests, a Docker image, and a GitHub Actions workflow.<br />
+      <sub>Java 17 · Maven · JUnit · Docker</sub>
     </td>
-    <td align="center" valign="top">
-      <img src="https://skillicons.dev/icons?i=vscode" height="42" alt="Visual Studio Code logo" /><br />
-      <strong>DEVELOPER</strong><br />
-      <sub>Build · Debug · Improve</sub>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/legend-codes/SELENIUM_AUTOMATION">Selenium Automation</a></strong><br />
+      Browser automation exercises written in Java with TestNG and run through GitHub Actions.<br />
+      <sub>Java · Selenium WebDriver · TestNG · GitHub Actions</sub>
     </td>
-    <td align="center" valign="top">
-      <img src="https://cdn.simpleicons.org/gnubash/BB9AF7" height="42" alt="GNU Bash logo" /><br />
-      <strong>PROGRAMMER</strong><br />
-      <sub>Logic · Code · Solutions</sub>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/legend-codes/maven-github">Maven CI/CD Pipeline</a></strong><br />
+      A Java build lab that combines Jenkins, automated tests, SonarQube analysis, and Docker packaging.<br />
+      <sub>Java 17 · Maven · Jenkins · SonarQube · Docker</sub>
     </td>
-    <td align="center" valign="top">
-      <img src="https://cdn.simpleicons.org/steam/7AA2F7" height="42" alt="Steam gaming logo" /><br />
-      <strong>GAMER</strong><br />
-      <sub>Play · Compete · Respawn</sub>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/MrZayidKhan/AetherGrid">AetherGrid</a></strong> <sub>· Team project</sub><br />
+      A marketplace prototype for renewable energy credits. I worked on the Express API and Supabase registry.<br />
+      <sub>Express · Supabase · PostgreSQL</sub>
     </td>
   </tr>
 </table>
 
----
+## Team contributions
 
-## 🧠 About Me
+| Project | My contribution |
+| --- | --- |
+| [AetherGrid](https://github.com/MrZayidKhan/AetherGrid/pull/13) | Express API, Supabase registry, and documentation for checking registry setup. |
+| [EmotiTune](https://github.com/MrZayidKhan/EmotiTune/pull/3) | Gesture-to-playback controls and ESP32 prototype testing. |
+| [Flora Archive](https://github.com/MrZayidKhan/flora-archive/pull/3) | Connected researcher forms to the backend and tested record creation, editing, and deletion. |
+| [Jyotisha Atlas](https://github.com/MrZayidKhan/Jyotisha-Atlas/pull/3) | Helped connect location and time-zone lookup to the birth form and tested input edge cases. |
+| [Grid-Based Agent Simulation](https://github.com/MrZayidKhan/Grid-Based-Agent-Simulation/pull/3) | Helped implement map-editor controls and tested custom maps. |
 
-Hey! I'm **Mohammed Muneeb**, also known as **Legend-codes** — a developer, programmer, coder and gamer who genuinely enjoys building stuff.
+## Tech stack and tools
 
-I like turning random ideas into real projects, experimenting with new technologies, solving problems and figuring out how things work. I can start with one small idea and somehow end up with ten tabs, three terminals and a brand-new project.
+| Area | Tools and technologies |
+| --- | --- |
+| Languages | <img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;Java &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;JavaScript &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;TypeScript &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;Python &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=c&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;C |
+| Web and data | <img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;HTML &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;CSS &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;React &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;Node.js &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=express&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;Express &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;MySQL &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=supabase&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;Supabase |
+| Testing and CI/CD | <img src="https://skillicons.dev/icons?i=selenium&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;Selenium &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=maven&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;Maven &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=jenkins&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;Jenkins &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;Docker &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;GitHub&nbsp;Actions |
+| Development | <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;Git &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;GitHub &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" width="23" height="23" align="absmiddle" alt="" />&nbsp;Visual&nbsp;Studio&nbsp;Code |
 
-- 💻 **Developer:** Building projects, experimenting and bringing ideas to life.
-- 🧑‍💻 **Programmer:** Always looking for a cleaner way to solve a problem.
-- 🎮 **Gamer:** Here for the challenge, the chaos and the next respawn.
-- ⚙️ **Tech enthusiast:** Interested in web development, software and cloud technologies.
-- 🚀 **Builder mindset:** Learn by making things, breaking things and fixing them.
-- 📚 **Always learning:** There is always another tool or concept to explore.
+## GitHub activity
 
-> *I don't chase bugs. I just give them a temporary place to live.* 🐛
+<p align="center">
+  <a href="https://github.com/legend-codes#js-contribution-activity">
+    <img src="https://streak-stats.demolab.com/?user=legend-codes&amp;theme=dark&amp;hide_border=true&amp;background=0A1733&amp;stroke=315B9A&amp;ring=59BFFF&amp;fire=8CE3FF&amp;currStreakNum=EAF7FF&amp;currStreakLabel=8CE3FF&amp;sideNums=EAF7FF&amp;sideLabels=C7E3FF&amp;dates=AFC8E9" width="65%" alt="Muneeb’s GitHub contribution streak" />
+  </a>
+</p>
 
----
-
-## ⚡ Tech Stack & Tools
-
-### 💻 Languages
-
-<table align="center" border="0" cellpadding="12" cellspacing="0">
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=html" height="42" alt="HTML" /><br /><sub>HTML</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=css" height="42" alt="CSS" /><br /><sub>CSS</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=js" height="42" alt="JavaScript" /><br /><sub>JavaScript</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=python" height="42" alt="Python" /><br /><sub>Python</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=java" height="42" alt="Java" /><br /><sub>Java</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=c" height="42" alt="C" /><br /><sub>C</sub></td>
-  </tr>
-</table>
-
-### ⚛️ Frameworks & Runtime
-
-<table align="center" border="0" cellpadding="14" cellspacing="0">
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=react" height="42" alt="React" /><br /><sub>React</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=nodejs" height="42" alt="Node.js" /><br /><sub>Node.js</sub></td>
-  </tr>
-</table>
-
-### 🐳 Database, DevOps & Version Control
-
-<table align="center" border="0" cellpadding="12" cellspacing="0">
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=mysql" height="42" alt="MySQL" /><br /><sub>MySQL</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=docker" height="42" alt="Docker" /><br /><sub>Docker</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=kubernetes" height="42" alt="Kubernetes" /><br /><sub>Kubernetes</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=git" height="42" alt="Git" /><br /><sub>Git</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=github" height="42" alt="GitHub" /><br /><sub>GitHub</sub></td>
-  </tr>
-</table>
-
----
-
-## 📊 GitHub Overview
-
-<div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Legend-codes&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=BB9AF7&icon_color=7AA2F7&text_color=C0CAF5&rank_icon=github" alt="GitHub stats including commits" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Legend-codes&layout=compact&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=BB9AF7&text_color=C0CAF5" alt="Most used languages" />
-  <br /><br />
-  <img width="65%" src="https://streak-stats.demolab.com/?user=Legend-codes&theme=tokyonight&hide_border=true&background=1A1B27&ring=BB9AF7&fire=7AA2F7&currStreakLabel=BB9AF7" alt="GitHub contribution streak" />
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Legend-codes&theme=tokyo-night&bg_color=1A1B27&color=C0CAF5&line=BB9AF7&point=7AA2F7&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-</div>
-
----
-
-## 🎮 Beyond the Keyboard
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2400&pause=850&color=7AA2F7&center=true&vCenter=true&width=650&lines=QUEUE+UP.+LOCK+IN.;ONE+MORE+MATCH...;JUST+ONE+MORE+ROUND;RESPAWN.+REPEAT." alt="Animated gaming messages" />
-  <h3><code>EAT. SLEEP. CODE. GAME. REPEAT.</code></h3>
-  <p><em>Developer by passion. Gamer by nature. Always ready for the next challenge.</em></p>
-</div>
-
----
-
-## 🔥 Developer Mode
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2300&pause=800&color=BB9AF7&center=true&vCenter=true&width=720&lines=Compiling+wild+ideas...;Turning+coffee+into+code...;One+more+commit+before+sleep...;Searching+for+the+missing+semicolon...;ERROR%3A+Sleep+not+found." alt="Animated developer messages" />
-  <br /><br />
-  <table align="center">
-    <tr><th align="left">MODE</th><th align="left">STATUS</th></tr>
-    <tr><td>Coding</td><td><code>ALWAYS ON</code></td></tr>
-    <tr><td>Building</td><td><code>IN PROGRESS</code></td></tr>
-    <tr><td>Debugging</td><td><code>FEATURE DEVELOPMENT</code></td></tr>
-    <tr><td>Gaming</td><td><code>QUEUE READY</code></td></tr>
-    <tr><td>Learning</td><td><code>NEVER ENDS</code></td></tr>
-    <tr><td>Sleep</td><td><code>NOT FOUND</code></td></tr>
-  </table>
-</div>
-
----
-
-## 🌌 Find Me on GitHub
-
-<div align="center">
-  <a href="https://github.com/Legend-codes"><img src="https://cdn.simpleicons.org/github/BB9AF7" height="56" alt="GitHub logo" /></a>
-  <br />
-  <h3><a href="https://github.com/Legend-codes">VISIT MY GITHUB</a></h3>
-  <p><sub>github.com/Legend-codes · Projects · Repositories</sub></p>
-  <br />
-  <img src="https://komarev.com/ghpvc/?username=Legend-codes&style=flat-square&color=9D7CD8&label=PROFILE+VISITORS" alt="Profile visitors" />
-  <br /><br />
-  <h3>Thanks for stopping by!</h3>
-  <p><em>Stay curious. Keep creating. Never stop building.</em></p>
-  <h3><code>THE NEXT COMMIT IS ALWAYS THE BEST ONE.</code></h3>
-  <p><strong>© Mohammed Muneeb | Legend-codes</strong></p>
-</div>
+<p align="center"><a href="https://github.com/legend-codes#js-contribution-activity">View the full contribution history</a></p>
