@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-cover.svg" width="100%" alt="Mohammed Muneeb, legend-codes. Java, web testing, and CI/CD." />
+  <img src="https://github.com/legend-codes/legend-codes/raw/3b74e83bc63f2cb53feb6baae644a6746be8ae00/assets/profile-cover.svg" width="100%" alt="Mohammed Muneeb, legend-codes. Java, web testing, and CI/CD." />
   <p>
     <a href="https://github.com/legend-codes?tab=repositories"><img src="https://img.shields.io/badge/Repositories-123a86?style=for-the-badge&amp;logo=github&amp;logoColor=c7edff" alt="Browse my repositories" /></a>
     <a href="https://github.com/legend-codes#js-contribution-activity"><img src="https://img.shields.io/badge/Contribution%20history-174bae?style=for-the-badge&amp;logo=github&amp;logoColor=c7edff" alt="View contribution history" /></a>
