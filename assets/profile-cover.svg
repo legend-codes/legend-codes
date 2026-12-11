@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Mohammed Muneeb · legend-codes</title>
+  <desc id="desc">An electric blue manga cover with ink outlines, halftone dots, and animated lightning. Java, testing, and delivery automation.</desc>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.4" fill="#041633" opacity=".28"/></pattern>
+    <pattern id="ink" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M1 0v9" stroke="#8fcfff" stroke-opacity=".12" stroke-width="2"/></pattern>
+    <linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#0f3ea3"/><stop offset="1" stop-color="#4ac6ff"/></linearGradient>
+    <linearGradient id="bolt" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#f5fcff"/><stop offset="1" stop-color="#65d6ff"/></linearGradient>
+    <clipPath id="page"><path d="M20 20h1160v320H20z"/></clipPath>
+  </defs>
+  <style>
+    .rush { animation: rush 3.8s ease-in-out infinite; }
+    .flare { animation: flare 3.8s ease-in-out infinite; }
+    .glint { animation: glint 5.6s ease-in-out infinite; }
+    .lag { animation-delay: -.8s; }
+    @keyframes rush { 0%,100% { opacity: .35; } 55% { opacity: .9; } }
+    @keyframes flare { 0%,100% { opacity: .32; } 53% { opacity: .85; } }
+    @keyframes glint { 0%,20%,100% { opacity: .18; } 55%,68% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .rush,.flare,.glint { animation: none; } }
+  </style>
+  <rect x="6" y="6" width="1188" height="348" fill="#070f22" stroke="#7bbcff" stroke-width="3"/>
+  <g clip-path="url(#page)">
+    <path d="M20 20h1160v320H20z" fill="#0a1733"/>
+    <path d="M694 350 832 10h355v341Z" fill="url(#blue)" stroke="#030e25" stroke-width="10"/>
+    <path d="M760 350 888 12h301v338Z" fill="url(#dots)"/>
+    <path d="M20 20h790L688 340H20Z" fill="url(#ink)"/>
+    <g fill="#d2f5ff" class="rush">
+      <path d="m1180 28-147 82 147-59zm0 42-165 79 165-51zm0 215-164-57 164 75zm-448 55 140-83-110 83zm446-118-138-31 138 12Z"/>
+    </g>
+    <g fill="none" stroke="#072552" stroke-width="3" opacity=".86">
+      <circle cx="1002" cy="182" r="113"/><circle cx="1002" cy="182" r="94"/>
+      <path d="M1002 54v17m0 223v17M878 182h17m214 0h17"/>
+    </g>
+    <path d="M1034 49 914 190h72l-30 120 155-167h-85l29-94z" fill="none" stroke="#b8f3ff" stroke-width="16" opacity=".52" class="flare"/>
+    <path d="M1034 49 914 190h72l-30 120 155-167h-85l29-94z" fill="url(#bolt)" stroke="#071833" stroke-width="8" stroke-linejoin="bevel"/>
+    <path class="glint" d="m1115 106 6-17 6 17 17 6-17 6-6 17-6-17-17-6z" fill="#e8fbff"/>
+    <path class="glint lag" d="m877 211 4-10 4 10 10 4-10 4-4 10-4-10-10-4z" fill="#b5efff"/>
+    <path d="M60 48h232l-10 36H60z" fill="#174aae" stroke="#64bdfa" stroke-width="2"/>
+    <text x="75" y="73" fill="#f0fbff" font-family="Consolas,monospace" font-weight="700" font-size="20" letter-spacing="2">@LEGEND-CODES</text>
+    <g font-family="Impact,Arial Black,Arial,sans-serif" font-style="italic" font-weight="900" letter-spacing="1" paint-order="stroke fill" stroke="#07132d" stroke-width="6">
+      <text x="59" y="165" fill="#f4fbff" font-size="76">MOHAMMED</text>
+      <text x="54" y="260" fill="#7cd8ff" font-size="108">MUNEEB</text>
+    </g>
+    <path d="M60 280h582l-5 4H60z" fill="#479dff"/>
+    <text x="62" y="312" fill="#e2f0ff" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="2">JAVA  /  WEB TESTING  /  CI/CD</text>
+  </g>
+  <path d="M20 58V20h38m1084 0h38v38M20 302v38h38m1084 0h38v-38" fill="none" stroke="#b6ecff" stroke-width="3"/>
+</svg>
